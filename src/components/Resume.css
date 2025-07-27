@@ -1,0 +1,206 @@
+/* Resume.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@600;700&family=Roboto:wght@400;500&family=Poppins:wght@600&display=swap');
+
+#resume {
+  background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 1rem 2rem; /* Increased padding-top to clear navbar */
+  position: relative;
+  overflow: hidden;
+}
+
+#resume::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 30% 20%, rgba(6, 182, 212, 0.15), transparent 70%);
+  z-index: 0;
+}
+
+#resume::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: linear-gradient(to top, rgba(6, 182, 212, 0.1), transparent);
+  z-index: 0;
+}
+
+#resume h2 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 2.5rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+#resume h3 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 1.75rem;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+#resume h4 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: #ffffff;
+  z-index: 1;
+}
+
+#resume h5 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 1.1rem;
+  color: #d1d5db;
+  z-index: 1;
+}
+
+#resume p {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+  color: #d1d5db;
+  z-index: 1;
+}
+
+#resume a {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  color: #06b6d4;
+  transition: color 0.3s ease;
+}
+
+#resume a:hover {
+  color: #0891b2;
+}
+
+.resume-card {
+  background: linear-gradient(145deg, rgba(45, 55, 72, 0.85), rgba(30, 41, 59, 0.9));
+  border-radius: 12px;
+  backdrop-filter: blur(15px);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1), 0 6px 40px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  z-index: 1;
+  padding: 2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.resume-card:hover {
+  transform: translateY(-5px);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1), 0 12px 48px rgba(0, 0, 0, 0.3), 0 0 16px rgba(6, 182, 212, 0.2);
+}
+
+.resume-card span {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  color: #06b6d4;
+}
+
+.resume-flex {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  #resume {
+    padding: 5rem 1rem 2rem; /* Adjusted padding-top for navbar */
+  }
+
+  .resume-card {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  #resume {
+    padding: 4.5rem 1rem 2rem; /* Adjusted padding-top for navbar */
+  }
+
+  #resume h2 {
+    font-size: 2.25rem;
+  }
+
+  #resume h3 {
+    font-size: 1.5rem;
+  }
+
+  #resume h4 {
+    font-size: 1.125rem;
+  }
+
+  #resume h5 {
+    font-size: 1rem;
+  }
+
+  #resume p {
+    font-size: 0.95rem;
+  }
+
+  .resume-card {
+    padding: 1.25rem;
+    backdrop-filter: none; /* Disable backdrop-filter for performance */
+  }
+
+  .resume-flex {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  #resume {
+    padding: 4rem 0.75rem 1.5rem; /* Adjusted padding-top for navbar */
+  }
+
+  #resume h2 {
+    font-size: 2rem;
+  }
+
+  #resume h3 {
+    font-size: 1.375rem;
+  }
+
+  #resume h4 {
+    font-size: 1rem;
+  }
+
+  #resume h5 {
+    font-size: 0.95rem;
+  }
+
+  #resume p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .resume-card {
+    padding: 1rem;
+  }
+
+  .resume-flex {
+    gap: 1.5rem;
+  }
+}
