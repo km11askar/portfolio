@@ -1,7 +1,7 @@
 /* SplashScreen.css */
-@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&display=swap'); */
 
-.splash-screen {
+/* .splash-screen {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -83,7 +83,6 @@
   outline-offset: 2px;
 }
 
-/* Enhanced responsive adjustments */
 @media (max-width: 1024px) {
   .terminal-box {
     width: 92%;
@@ -113,8 +112,7 @@
     font-size: 1.5rem;
   }
   .particle {
-    animation-duration: 4s; /* Slightly faster animation for smaller screens */
-  }
+    animation-duration: 4s; 
   .particle-1 { top: 15%; left: 20%; }
   .particle-2 { top: 35%; left: 65%; }
   .particle-3 { top: 55%; left: 30%; }
@@ -164,10 +162,10 @@
   .particle-2 { width: 5px; height: 5px; top: 32%; left: 68%; }
   .particle-3 { width: 8px; height: 8px; top: 58%; left: 28%; }
   .particle-4 { width: 4px; height: 4px; top: 78%; left: 48%; }
-}
+} */
 
 /* For very small screens (below 360px) */
-@media (max-width: 360px) {
+/* @media (max-width: 360px) {
   .terminal-box {
     padding: 0.5rem;
   }
@@ -185,4 +183,4 @@
   .particle {
     animation-duration: 3s;
   }
-}
+} */

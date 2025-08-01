@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import SplashScreen from './components/SplashScreen';
+// import SplashScreen from './components/SplashScreen';
 import Navbar from './components/Navbar';
 import Home from './components/Home';
 import About from './components/About';
@@ -26,10 +26,10 @@ function App() {
   }, []);
 
   return (
-    <div className="App">
-      {loading ? (
-        <SplashScreen />
-      ) : (
+    // <div className="App">
+    //   {loading ? (
+    //     <SplashScreen />
+    //   ) : (
         <>
           <Navbar />
           <div className="content">
@@ -44,8 +44,8 @@ function App() {
           <Footer />
         </>
       )}
-    </div>
-  );
-}
+//     </div>
+//   );
+// }
 
 export default App;
